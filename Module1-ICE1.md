@@ -7,6 +7,8 @@
 
 ### 1. Differences between Python 2 & 3
 
+![](https://github.com/Ruthvicp/CS5590_PyDL/blob/master/Module1/ICE1/Documentation/py_diff.JPG)
+
 ### 2a. Take the user first name and last name and print it in reversed form
 
 Source Code
