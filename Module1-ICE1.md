@@ -2,8 +2,8 @@
 
 ***
 
-### Source Code : Here[https://github.com/Ruthvicp/CS5590_PyDL/tree/master/Module1/ICE1/Source]
-### Video : Youtube[https://github.com/Ruthvicp/CS5590_PyDL/tree/master/Module1/ICE1/Source]
+### Source Code : [Here](https://github.com/Ruthvicp/CS5590_PyDL/tree/master/Module1/ICE1/Source)
+### Video : [Youtube](https://github.com/Ruthvicp/CS5590_PyDL/tree/master/Module1/ICE1/Source)
 
 ### 1. Differences between Python 2 & 3
 
