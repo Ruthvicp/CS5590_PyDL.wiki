@@ -3,7 +3,7 @@
 ***
 
 ### Source Code : [Here](https://github.com/Ruthvicp/CS5590_PyDL/tree/master/Module1/ICE2/Source)
-### Video : [Youtube](https://youtu.be/SqbE75-3sRQ)
+### Video : [Youtube](https://www.youtube.com/watch?v=xOYkHlxpETk&t=7s)
 
 ### 1. Find the average height of 'n' plants in a list
 
