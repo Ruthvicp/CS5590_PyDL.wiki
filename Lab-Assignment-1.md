@@ -30,7 +30,7 @@ We have used python3 to create classes and their objects based on the efficient 
 
 **2. Create a dictionary from list of tuples & sort them**
 #### Code Snippets 
-![](https://github.com/Ruthvicp/CS5590_PyDL/raw/master/Module1/Lab_Assignment/Lab1/Documentation/Tuples_Code.JPG)
+![](https://github.com/Ruthvicp/CS5590_PyDL/raw/master/Module1/Lab_Assignment/Lab1/Documentation/Tuples_code.JPG)
 #### Output
 ![](https://github.com/Ruthvicp/CS5590_PyDL/raw/master/Module1/Lab_Assignment/Lab1/Documentation/Tuples_op.JPG)
 
@@ -59,6 +59,9 @@ We have used python3 to create classes and their objects based on the efficient 
 #### Code Snippets 
 ![](https://github.com/Ruthvicp/CS5590_PyDL/raw/master/Module1/Lab_Assignment/Lab1/Documentation/statesandCapitals_code.png)
 #### Output
+
+This output is also saved to file (https://github.com/Ruthvicp/CS5590_PyDL/blob/master/Module1/Lab_Assignment/Lab1/Source/output.txt)
+
 ![](https://github.com/Ruthvicp/CS5590_PyDL/raw/master/Module1/Lab_Assignment/Lab1/Documentation/statesandCapitals.png)
 
 ### Conclusion
