@@ -2,8 +2,9 @@
 * Ruthvic Punyamurtula (Problems - 1,2,4)
 * Sai Charan Kothapalli (problems - 3,5,6)
 
-### Demo
-* [youtube]()
+### Resources
+* [youtube demo](https://youtu.be/UopJdZNm8WE)
+* [Source Code](https://github.com/Ruthvicp/CS5590_PyDL/tree/master/Module1/Lab_Assignment/Lab1/Source)
 
 ### Introduction
 This is lab assignment 1 of cs5590 - python/Deep Learning class. This assignment gives a head start for python programming required for ML and DL. This lab is based on the tasks done in ICE 1, ICE 2 & ICE 3 which can be found [here](https://github.com/Ruthvicp/CS5590_PyDL/tree/master/Module1/In_Class_Exercise)
