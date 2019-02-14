@@ -36,7 +36,7 @@ We have used python3 to create classes and their objects based on the efficient 
 
 **3. Finding i) A intersection B  ii) (A union B) - (A intersection B)**
 #### Code Snippets 
-![](https://github.com/Ruthvicp/CS5590_PyDL/raw/master/Module1/Lab_Assignment/Lab1/Documentation/Tuples_Code.JPG)
+![](https://github.com/Ruthvicp/CS5590_PyDL/raw/master/Module1/Lab_Assignment/Lab1/Documentation/commonstudent_code.png)
 #### Output
 ![](https://github.com/Ruthvicp/CS5590_PyDL/raw/master/Module1/Lab_Assignment/Lab1/Documentation/commonstudent.png)
 
@@ -50,14 +50,14 @@ We have used python3 to create classes and their objects based on the efficient 
 **5. Flight Reservation System**
 
 #### Code Snippets 
-![](https://github.com/Ruthvicp/CS5590_PyDL/raw/master/Module1/Lab_Assignment/Lab1/Documentation/LongestSubString_code.JPG)
+![](https://github.com/Ruthvicp/CS5590_PyDL/raw/master/Module1/Lab_Assignment/Lab1/Documentation/fligh_code.png)
 #### Output
 ![](https://github.com/Ruthvicp/CS5590_PyDL/raw/master/Module1/Lab_Assignment/Lab1/Documentation/fligh.png)
 
 **6. Web Scraping to find states and Capitals**
 
 #### Code Snippets 
-![](https://github.com/Ruthvicp/CS5590_PyDL/raw/master/Module1/Lab_Assignment/Lab1/Documentation/LongestSubString_code.JPG)
+![](https://github.com/Ruthvicp/CS5590_PyDL/raw/master/Module1/Lab_Assignment/Lab1/Documentation/statesandCapitals_code.png)
 #### Output
 ![](https://github.com/Ruthvicp/CS5590_PyDL/raw/master/Module1/Lab_Assignment/Lab1/Documentation/statesandCapitals.png)
 
