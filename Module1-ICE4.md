@@ -15,7 +15,7 @@
 
 Accuracy : 92.10
 
-![](https://github.com/Ruthvicp/CS5590_PyDL/blob/master/Module1/In_Class_Exercise/ICE4/Documentation/iris_nb_output.JPG)
+![](https://github.com/Ruthvicp/CS5590_PyDL/blob/master/Module1/In_Class_Exercise/ICE4/Documentation/iris_nb_op.JPG)
 
 ### 2. Using iris dataset, create linear SVM model and evaluate the model on test data. also use cross-validation to split the data.
 
