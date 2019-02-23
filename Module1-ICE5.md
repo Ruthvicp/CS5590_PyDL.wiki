@@ -3,7 +3,7 @@
 ***
 
 ### Source Code : [Here](https://github.com/Ruthvicp/CS5590_PyDL/tree/master/Module1/In_Class_Exercise/ICE5/Source)
-### Video : [Youtube](https://youtu.be/LANHTaKoiwU)
+### Video : [Youtube](https://youtu.be/RmE9Qc_zCMc)
 
 ### Apply K-Means Clustering and calculate Silhouette
 * Source Code:
