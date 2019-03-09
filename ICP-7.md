@@ -3,7 +3,7 @@
 ***
 
 ### Source Code : [Here](https://github.com/Ruthvicp/CS5590_PyDL/tree/master/Module1/In_Class_Exercise/ICE7/Source)
-### Video : [Youtube](https://youtu.be/RmE9Qc_zCMc)
+### Video : [Youtube](https://youtu.be/seYXIT57TqI)
 
 ### Perform NLP pipeline - Tokenization, lemmatization, POS, NER
 * Source Code:
