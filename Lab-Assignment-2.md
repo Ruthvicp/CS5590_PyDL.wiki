@@ -25,11 +25,15 @@ Used pandas Dataframe for data cleaning, used NLTK for nlp pipeline, performed s
 ### Workflow
 
 **1. Apply Classification algorithms - Naive Bayes, SVM, KNN**
+### Naive bayes
+![](https://github.com/Ruthvicp/CS5590_PyDL/raw/master/Module1/Lab_Assignment/Lab2/documentation/Screen%20Shot%202019-03-13%20at%2011.27.13%20PM.png)
 
-#### Code Snippets 
-![](https://github.com/Ruthvicp/CS5590_PyDL/raw/master/Module1/Lab_Assignment/Lab1/Documentation/NetAmount_Code.JPG)
-#### Output
-![](https://github.com/Ruthvicp/CS5590_PyDL/raw/master/Module1/Lab_Assignment/Lab1/Documentation/NetAmount_Op.JPG)
+#### SVM 
+![](https://github.com/Ruthvicp/CS5590_PyDL/raw/master/Module1/Lab_Assignment/Lab2/documentation/Screen%20Shot%202019-03-13%20at%2011.28.18%20PM.png)
+
+![](https://github.com/Ruthvicp/CS5590_PyDL/raw/master/Module1/Lab_Assignment/Lab2/documentation/Screen%20Shot%202019-03-13%20at%2011.28.37%20PM.png)
+#### KNN
+![](https://github.com/Ruthvicp/CS5590_PyDL/raw/master/Module1/Lab_Assignment/Lab2/documentation/Screen%20Shot%202019-03-13%20at%2011.28.51%20PM.png)
 
 **2. Apply K-Means clustering**
 #### Code Snippets 
