@@ -3,7 +3,7 @@
 * Sai Charan Kothapalli (problems - 1,2)
 
 ### Resources
-* [youtube demo](https://youtu.be/UopJdZNm8WE)
+* [youtube demo - part 2](https://youtu.be/VLTnGENh5HE)
 * [Source Code](https://github.com/Ruthvicp/CS5590_PyDL/tree/master/Module1/Lab_Assignment/Lab2)
 
 ### Introduction
@@ -20,7 +20,7 @@ This is lab assignment 2 of cs5590 - python/Deep Learning class. This lab is bas
 
 ### Approaches/Methods
 
-Used pandas Dataframe for data cleaning, used NLTK for nlp pipeline, perfromed silhoutte score calculation for evaluating k-means
+Used pandas Dataframe for data cleaning, used NLTK for nlp pipeline, performed silhoutte score calculation for evaluating k-means
 
 ### Workflow
 
@@ -39,13 +39,12 @@ Used pandas Dataframe for data cleaning, used NLTK for nlp pipeline, perfromed s
 
 **3. Read given text file and perform lemmatization, tokenization, tri-grams and pick top 10 trigrams**
 #### Code Snippets 
-![](https://github.com/Ruthvicp/CS5590_PyDL/raw/master/Module1/Lab_Assignment/Lab1/Documentation/commonstudent_code.png)
+![](https://github.com/Ruthvicp/CS5590_PyDL/raw/master/Module1/Lab_Assignment/Lab3/Documentation/3_code.JPG)
 #### Output
-![](https://github.com/Ruthvicp/CS5590_PyDL/raw/master/Module1/Lab_Assignment/Lab1/Documentation/commonstudent.png)
+![](https://github.com/Ruthvicp/CS5590_PyDL/raw/master/Module1/Lab_Assignment/Lab1/Documentation/3_op.JPG)
 
 **4. Perform Multiple linear regression**
 
-#### Code Snippets 
-![](https://github.com/Ruthvicp/CS5590_PyDL/raw/master/Module1/Lab_Assignment/Lab1/Documentation/LongestSubString_code.JPG)
-#### Output
-![](https://github.com/Ruthvicp/CS5590_PyDL/raw/master/Module1/Lab_Assignment/Lab1/Documentation/LongestSubString_Op.JPG)
+#### Notebook
+![](https://github.com/Ruthvicp/CS5590_PyDL/blob/master/Module1/Lab_Assignment/Lab2/source/Multiple_Regression.ipynb)
+
