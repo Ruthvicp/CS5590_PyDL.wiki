@@ -39,9 +39,9 @@ Used pandas Dataframe for data cleaning, used NLTK for nlp pipeline, performed s
 
 **3. Read given text file and perform lemmatization, tokenization, tri-grams and pick top 10 trigrams**
 #### Code Snippets 
-![](https://github.com/Ruthvicp/CS5590_PyDL/raw/master/Module1/Lab_Assignment/Lab3/Documentation/3_code.png)
+![](https://github.com/Ruthvicp/CS5590_PyDL/raw/master/Module1/Lab_Assignment/Lab2/Documentation/3_code.JPG)
 #### Output
-![](https://github.com/Ruthvicp/CS5590_PyDL/raw/master/Module1/Lab_Assignment/Lab1/Documentation/3_op.png)
+![](https://github.com/Ruthvicp/CS5590_PyDL/raw/master/Module1/Lab_Assignment/Lab2/Documentation/3_op.JPG)
 
 **4. Perform Multiple linear regression**
 
