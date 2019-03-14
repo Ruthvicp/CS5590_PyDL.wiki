@@ -45,6 +45,7 @@ Used pandas Dataframe for data cleaning, used NLTK for nlp pipeline, performed s
 
 **4. Perform Multiple linear regression**
 
-#### Notebook
-![](https://github.com/Ruthvicp/CS5590_PyDL/raw/master/Module1/Lab_Assignment/Lab2/source/Multiple_Regression.ipynb)
-
+#### Code Snippets 
+![](https://github.com/Ruthvicp/CS5590_PyDL/raw/master/Module1/Lab_Assignment/Lab2/documentation/4_code.JPG)
+#### Output
+![](https://github.com/Ruthvicp/CS5590_PyDL/raw/master/Module1/Lab_Assignment/Lab2/documentation/4_op.JPG)
