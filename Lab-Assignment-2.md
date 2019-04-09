@@ -3,6 +3,7 @@
 * Sai Charan Kothapalli (problems - 1,2)
 
 ### Resources
+* [youtube demo - part 1](https://www.youtube.com/watch?v=ZcZiypuSbPY&feature=youtu.be)
 * [youtube demo - part 2](https://youtu.be/VLTnGENh5HE)
 * [Source Code](https://github.com/Ruthvicp/CS5590_PyDL/tree/master/Module1/Lab_Assignment/Lab2)
 
