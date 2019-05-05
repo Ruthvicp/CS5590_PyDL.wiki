@@ -47,6 +47,22 @@ The plots showing accuracy & loss for train & validation data is shown below
 
 4.
 
-5.
+5. Text Classification with LSTM
+
+The dataset used is - https://www.kaggle.com/c/sentiment-analysis-on-movie-reviews/data
+As it is a text data, we used the original dataset and uploaded the content to google colab with runtime as GPU.
+
+The code snippet describing the data is given below
+
+![](https://github.com/Ruthvicp/CS5590_PyDL/raw/master/Module2/Lab_Assignment/Lab3/Documentation/5_data.JPG)
+
+The LSTM model used for Text classification is
+![](https://github.com/Ruthvicp/CS5590_PyDL/raw/master/Module2/Lab_Assignment/Lab3/Documentation/5_model.JPG)
+
+We trained the model for 5 epochs, with a batch size of 256 for faster training and got an accuracy of 66%
+![](https://github.com/Ruthvicp/CS5590_PyDL/raw/master/Module2/Lab_Assignment/Lab3/Documentation/5_train.JPG)
+
+The plots showing accuracy for train & validation data is shown below
+![](https://github.com/Ruthvicp/CS5590_PyDL/raw/master/Module2/Lab_Assignment/Lab3/Documentation/5_plots.JPG)
 
 6.
