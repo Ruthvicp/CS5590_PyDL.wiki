@@ -1,0 +1,52 @@
+### Submitted By 
+* Ruthvic Punyamurtula (Problems - 3,5)
+* Sai Charan Kothapalli (problems - 1,2,4)
+
+### Resources
+* [youtube demo - 1,2,4](https://www.youtube.com/watch?v=ZcZiypuSbPY&feature=youtu.be)
+* [youtube demo - 3,5](https://youtu.be/26qCL5X1cro)
+* [Source Code](https://github.com/Ruthvicp/CS5590_PyDL/tree/master/Module2/Lab_Assignment/Lab3)
+
+### Introduction
+This is lab assignment 3 of CS5590 - python/Deep Learning class. This lab specifically consists of several deep learning tasks based on regression, CNN and LSTM.
+
+### Objective
+
+ In this assignment, we used Kaggle datasets & implemented 
+
+* Linear Regression
+* Logistics Regression
+* Image Classification with CNN
+* Text Classification with CNN
+* Text classification with LSTM
+* Compare Text Classification with CNN & LSTM
+
+### Approaches/Methods
+
+1.
+
+2.
+
+3. Image Classification with CNN
+
+The dataset used is - https://www.kaggle.com/slothkong/10-monkey-species
+The initial data had 10 classes/species of monkeys. Due to laptop performance issues, we have reduced the dataset to 3 species of monkeys and loaded the data into /content of google colab - with runtime as GPU.
+
+The code snippet describing the data size is given below
+
+![](https://github.com/Ruthvicp/CS5590_PyDL/raw/master/Module2/Lab_Assignment/Lab3/Documentation/3_code.JPG)
+
+The model used for classification is
+![](https://github.com/Ruthvicp/CS5590_PyDL/raw/master/Module2/Lab_Assignment/Lab3/Documentation/3_model.JPG)
+
+Because we had small data & training on 20 epochs the accuracy obtained is low (about 35%)
+![](https://github.com/Ruthvicp/CS5590_PyDL/raw/master/Module2/Lab_Assignment/Lab3/Documentation/3_train.JPG)
+
+The plots showing accuracy & loss for train & validation data is shown below
+![](https://github.com/Ruthvicp/CS5590_PyDL/raw/master/Module2/Lab_Assignment/Lab3/Documentation/3_plots.JPG)
+
+4.
+
+5.
+
+6.
