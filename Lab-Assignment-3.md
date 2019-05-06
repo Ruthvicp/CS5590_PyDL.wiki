@@ -39,13 +39,6 @@ This is lab assignment 3 of CS5590 - python/Deep Learning class. This lab specif
 ### Tensorboard
 ![](https://github.com/Ruthvicp/CS5590_PyDL/blob/master/Module2/Lab_Assignment/Lab3/Documentation/Charan_Lab3_screenshots/Screen%20Shot%202019-05-05%20at%209.32.20%20PM.png)
 
-![](https://github.com/Ruthvicp/CS5590_PyDL/blob/master/Module2/Lab_Assignment/Lab3/Documentation/Charan_Lab3_screenshots/CNNutput.png)
-
-![](https://github.com/Ruthvicp/CS5590_PyDL/blob/master/Module2/Lab_Assignment/Lab3/Documentation/Charan_Lab3_screenshots/2CNN.png)
-
-### Tensorboard
-![](https://github.com/Ruthvicp/CS5590_PyDL/blob/master/Module2/Lab_Assignment/Lab3/Documentation/Charan_Lab3_screenshots/Screen%20Shot%202019-05-05%20at%209.37.24%20PM.png)
-
 ## 3. Image Classification with CNN
 
 The dataset used is - https://www.kaggle.com/slothkong/10-monkey-species
@@ -65,6 +58,12 @@ The plots showing accuracy & loss for train & validation data is shown below
 ![](https://github.com/Ruthvicp/CS5590_PyDL/raw/master/Module2/Lab_Assignment/Lab3/Documentation/3_plots.JPG)
 
 ## 4. Text Classification with CNN
+![](https://github.com/Ruthvicp/CS5590_PyDL/blob/master/Module2/Lab_Assignment/Lab3/Documentation/Charan_Lab3_screenshots/CNNutput.png)
+
+![](https://github.com/Ruthvicp/CS5590_PyDL/blob/master/Module2/Lab_Assignment/Lab3/Documentation/Charan_Lab3_screenshots/2CNN.png)
+
+### Tensorboard
+![](https://github.com/Ruthvicp/CS5590_PyDL/blob/master/Module2/Lab_Assignment/Lab3/Documentation/Charan_Lab3_screenshots/Screen%20Shot%202019-05-05%20at%209.37.24%20PM.png)
 
 5. Text Classification with LSTM
 
