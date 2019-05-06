@@ -83,4 +83,15 @@ We trained the model for 5 epochs, with a batch size of 256 for faster training 
 The plots showing accuracy for train & validation data is shown below
 ![](https://github.com/Ruthvicp/CS5590_PyDL/raw/master/Module2/Lab_Assignment/Lab3/Documentation/5_plots.JPG)
 
-6.
+## 6. Comparisons on CNN and LSTM models
+We can clearly see that by comparing the accuracy and the tensorboard results
+CNN text classification has obtained an accuracy of 71.47%
+CNN image classification has obtained an accuracy of 31.34%
+LSTM has obtained a validation accuracy of 61.29%
+
+CNN text classification though is run on 5, 10, 15 epochs has produced different learning rates with a better accuracy for each epoch with an improving accuracy each time it is feed more data.
+LSTM is a slow learner for which it gives varying accuracies for each time the text is given as input, where it learns for each continuous text data feed.
+
+We can conclude by these accuracies that CNN outperforms LSTM for text classification.
+
+ 
