@@ -36,10 +36,8 @@ This is lab assignment 3 of CS5590 - python/Deep Learning class. This lab specif
 
 ![](https://github.com/Ruthvicp/CS5590_PyDL/blob/master/Module2/Lab_Assignment/Lab3/Documentation/Charan_Lab3_screenshots/Screen%20Shot%202019-05-05%20at%209.36.54%20PM.png)
 
-## Tensorboard
+### Tensorboard
 ![](https://github.com/Ruthvicp/CS5590_PyDL/blob/master/Module2/Lab_Assignment/Lab3/Documentation/Charan_Lab3_screenshots/Screen%20Shot%202019-05-05%20at%209.32.20%20PM.png)
-
-### 3. Image Classification with CNN
 
 ![](https://github.com/Ruthvicp/CS5590_PyDL/blob/master/Module2/Lab_Assignment/Lab3/Documentation/Charan_Lab3_screenshots/CNNutput.png)
 
@@ -47,6 +45,8 @@ This is lab assignment 3 of CS5590 - python/Deep Learning class. This lab specif
 
 ### Tensorboard
 ![](https://github.com/Ruthvicp/CS5590_PyDL/blob/master/Module2/Lab_Assignment/Lab3/Documentation/Charan_Lab3_screenshots/Screen%20Shot%202019-05-05%20at%209.37.24%20PM.png)
+
+## 3. Image Classification with CNN
 
 The dataset used is - https://www.kaggle.com/slothkong/10-monkey-species
 The initial data had 10 classes/species of monkeys. Due to laptop performance issues, we have reduced the dataset to 3 species of monkeys and loaded the data into /content of google colab - with runtime as GPU.
