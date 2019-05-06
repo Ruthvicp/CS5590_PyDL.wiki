@@ -23,11 +23,29 @@ This is lab assignment 3 of CS5590 - python/Deep Learning class. This lab specif
 
 ### Approaches/Methods
 
-1.
+## 1.Linear Regression
+![](https://github.com/Ruthvicp/CS5590_PyDL/blob/master/Module2/Lab_Assignment/Lab3/Documentation/Charan_Lab3_screenshots/Screen%20Shot%202019-05-05%20at%209.36.32%20PM.png)
 
-2.
+![](https://github.com/Ruthvicp/CS5590_PyDL/blob/master/Module2/Lab_Assignment/Lab3/Documentation/Charan_Lab3_screenshots/Screen%20Shot%202019-05-05%20at%209.36.44%20PM.png)
+
+### Tensorboard
+![](https://github.com/Ruthvicp/CS5590_PyDL/blob/master/Module2/Lab_Assignment/Lab3/Documentation/Charan_Lab3_screenshots/Screen%20Shot%202019-05-05%20at%209.32.20%20PM.png)
+
+## 2. Logistic Regression
+![](https://github.com/Ruthvicp/CS5590_PyDL/blob/master/Module2/Lab_Assignment/Lab3/Documentation/Charan_Lab3_screenshots/Screen%20Shot%202019-05-05%20at%209.36.54%20PM.png)
+
+![](https://github.com/Ruthvicp/CS5590_PyDL/blob/master/Module2/Lab_Assignment/Lab3/Documentation/Charan_Lab3_screenshots/Screen%20Shot%202019-05-05%20at%209.36.54%20PM.png)
+
+## Tensorboard
+![](https://github.com/Ruthvicp/CS5590_PyDL/blob/master/Module2/Lab_Assignment/Lab3/Documentation/Charan_Lab3_screenshots/Screen%20Shot%202019-05-05%20at%209.32.20%20PM.png)
 
 3. Image Classification with CNN
+
+![](https://github.com/Ruthvicp/CS5590_PyDL/blob/master/Module2/Lab_Assignment/Lab3/Documentation/Charan_Lab3_screenshots/CNNutput.png)
+
+![](https://github.com/Ruthvicp/CS5590_PyDL/blob/master/Module2/Lab_Assignment/Lab3/Documentation/Charan_Lab3_screenshots/2CNN.png)
+
+
 
 The dataset used is - https://www.kaggle.com/slothkong/10-monkey-species
 The initial data had 10 classes/species of monkeys. Due to laptop performance issues, we have reduced the dataset to 3 species of monkeys and loaded the data into /content of google colab - with runtime as GPU.
@@ -45,7 +63,7 @@ Because we had small data & training on 20 epochs the accuracy obtained is low (
 The plots showing accuracy & loss for train & validation data is shown below
 ![](https://github.com/Ruthvicp/CS5590_PyDL/raw/master/Module2/Lab_Assignment/Lab3/Documentation/3_plots.JPG)
 
-4.
+## 4. Text Classification with CNN
 
 5. Text Classification with LSTM
 
